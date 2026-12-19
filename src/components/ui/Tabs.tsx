@@ -96,7 +96,7 @@ export function Tabs<T extends string>({
       role="tablist"
       aria-label={ariaLabel}
       className={cn(
-        'flex items-center gap-1 border-b border-border overflow-x-auto max-w-full',
+        'flex items-center gap-1 border-b border-border overflow-x-auto overflow-y-hidden max-w-full',
         className
       )}
     >
@@ -134,7 +134,7 @@ export function Tabs<T extends string>({
             {active && (
               <span
                 aria-hidden="true"
-                className="absolute inset-x-0 bottom-[-1px] h-[2px] bg-accent rounded-full"
+                className="absolute inset-x-0 bottom-0 h-[2px] bg-accent rounded-full"
               />
             )}
           </button>

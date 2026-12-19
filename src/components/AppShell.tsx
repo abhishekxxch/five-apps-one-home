@@ -182,7 +182,7 @@ export function AppShell({ route, onNavigate, children }: AppShellProps) {
               <NavItem
                 active={route.name === 'client-call' && route.clientId === 'harborline'}
                 icon={<PhoneCall className="h-4 w-4 shrink-0" aria-hidden="true" />}
-                label="Next call · Harborline"
+                label="Harborline call"
                 trailingText="10m"
                 onClick={() => go({ name: 'client-call', clientId: 'harborline' })}
               />
@@ -289,7 +289,7 @@ export function AppShell({ route, onNavigate, children }: AppShellProps) {
   return (
     <div className="flex min-h-screen bg-canvas text-ink">
       {/* Desktop Sidebar */}
-      <aside className="hidden lg:block lg:w-[244px] lg:shrink-0 lg:sticky lg:top-0 lg:h-screen">
+      <aside className="hidden lg:block lg:w-[252px] lg:shrink-0 lg:sticky lg:top-0 lg:h-screen">
         {sidebarContent}
       </aside>
 
