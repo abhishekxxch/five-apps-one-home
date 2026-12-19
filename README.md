@@ -33,7 +33,7 @@ A unified studio workspace that brings **Projects, Clients, Finance, Hiring, and
 - Vite 6 + Tailwind CSS v4
 - `lucide-react` icons
 - Hash routing for reliable static hosting on GitHub Pages
-- GitHub Actions automated deployment to GitHub Pages
+- Deployed via GitHub Pages (`gh-pages` branch)
 
 ## Run locally
 
